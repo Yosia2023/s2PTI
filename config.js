@@ -1,4 +1,4 @@
 // config.js
 const APP_CONFIG = {
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/GANTI_DENGAN_DEPLOYMENT_ID_ANDA/exec"
+  APPS_SCRIPT_URL: "hhttps://script.google.com/macros/s/AKfycbylvweK48A2JLJP1fdGqqOdMIzUPP92cTHJSvzyGwzaePmbi6mHZlkvmNczXNQ19HPcug/exec"
 };
